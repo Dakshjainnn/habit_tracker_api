@@ -6,17 +6,17 @@ This API supports user authentication (JWT), CRUD operations for habits, advance
 
 # Features
 
-Secure Authentication: User registration and login via JWT.
+1. Secure Authentication: User registration and login via JWT.
 
-Rate Limiting: Protects the API against brute-force and DDoS attacks (100 requests per user/IP per hour).
+2. Rate Limiting: Protects the API against brute-force and DDoS attacks (100 requests per user/IP per hour).
 
-Habit Management (CRUD): Create, Read, Update, and Delete habits.
+3. Habit Management (CRUD): Create, Read, Update, and Delete habits.
 
-Daily Tracking: Log completion status, ensuring only one entry per day.
+4. Daily Tracking: Log completion status, ensuring only one entry per day.
 
-Streak Calculation: Calculates the current consecutive days streak for any habit.
+5. Streak Calculation: Calculates the current consecutive days streak for any habit.
 
-Filtering & Pagination: Supports filtering habits by tag and paginating results.
+6. Filtering & Pagination: Supports filtering habits by tag and paginating results.
 
 # Setup and Installation
 
